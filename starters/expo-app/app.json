@@ -1,22 +1,24 @@
 {
   "expo": {
-    "name": "Example App",
-    "slug": "example-app",
+    "name": "Todo List – Expo App Builder",
+    "slug": "todo-list-expo-app-builder",
     "version": "1.0.0",
     "orientation": "default",
     "runtimeVersion": {
       "policy": "appVersion"
     },
     "icon": "./assets/images/icon.png",
-    "scheme": "expoapp",
+    "scheme": "todolist",
+    "owner": "aidanpotts",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.example.app",
+      "bundleIdentifier": "com.todolist.expoappbuilder",
+      "appleTeamId": "6HHQKDN6DF",
       "supportsTablet": true
     },
     "android": {
-      "package": "com.example.app",
+      "package": "com.todolist.expoappbuilder",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -34,16 +36,30 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#F3EFE7",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
       ],
-      "expo-observe"
+      "expo-observe",
+      "expo-sqlite"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "6201b90e-b2db-405f-bdae-e88e05287f2f"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6201b90e-b2db-405f-bdae-e88e05287f2f"
     }
   }
 }

@@ -30,16 +30,18 @@
     }
   },
   "$schema": ".exact/checkout/scripts/app.schema.json",
-  "name": "Example App",
-  "short_name": "Example App",
-  "id": "com.example.app",
+  "name": "Todo List \u2013 Expo App Builder",
+  "short_name": "Todo List \u2013 Expo App Builder",
+  "id": "com.todolist.expoappbuilder",
   "start_url": "/",
   "display": "standalone",
   "app": {
-    "id": "com.example.app",
-    "name": "Example App"
+    "id": "com.todolist.expoappbuilder",
+    "name": "Todo List \u2013 Expo App Builder"
   },
-  "launch": ["observe"],
+  "launch": [
+    "observe"
+  ],
   "moduleConfig": {
     "observe": {
       "projectId": "REPLACE_WITH_EAS_PROJECT_ID"

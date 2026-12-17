@@ -8,3 +8,24 @@ export function layoutMode(width: number, height: number): LayoutMode {
   if (width <= 360) return 'folded';
   return 'phone';
 }
+
+/** Wide windows get a list plus an editor. Folded and portrait phones stay one column. */
+export function usesSplitLayout(mode: LayoutMode): boolean {
+  return mode === 'landscape' || mode === 'unfolded';
+}
+
+export function listPaneWidth(mode: LayoutMode): number {
+  return mode === 'unfolded' ? 420 : 340;
+}
+
+export function screenPadding(mode: LayoutMode): number {
+  if (mode === 'folded') return 12;
+  if (mode === 'unfolded') return 28;
+  return 20;
+}
+
+export function summarySize(mode: LayoutMode): number {
+  if (mode === 'folded') return 22;
+  if (mode === 'unfolded') return 34;
+  return 28;
+}
