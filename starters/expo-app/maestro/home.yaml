@@ -1,7 +1,8 @@
 # Opens the app and checks that the Home screen loads.
 # Change appId when the bundle id changes (scripts/rename.sh does it).
-appId: com.example.app
+appId: com.todolist.expoappbuilder
 ---
 - launchApp
-- assertVisible: "get started"
+- assertVisible: "Todos"
+- assertVisible: "No tasks yet"
 - takeScreenshot: home

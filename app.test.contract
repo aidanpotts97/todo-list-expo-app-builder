@@ -1,6 +1,6 @@
 test "the home tab greets you and shows the linked mark"
   expect tree has "root"
-  expect text "greeting" == "Hello from Example App."
+  expect text "greeting" == "Hello from Todo List – Expo App Builder."
   expect tree has "mark"
   expect tree has "logo"
   expect tree has "sticky-label"

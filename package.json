@@ -1,5 +1,5 @@
 {
-  "name": "example-app",
+  "name": "todo-list-expo-app-builder",
   "private": true,
   "scripts": {
     "start": "bun exact.mjs web",
